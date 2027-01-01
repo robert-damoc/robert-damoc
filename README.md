@@ -2,7 +2,7 @@ Hi, I'm Robert. I build and scale Ruby on Rails backends, and I'm open to remote
 
 Most of my code is private, but you can try two of my apps. Both are built with Rails 8, PostgreSQL and Hotwire:
 
-- **[Cookbook](https://robert-cookbook.onrender.com/)**: a recipe app with weekly meal plans and a shopping list, in Romanian and English.
+- **[Cookbook](https://robert-cookbook.onrender.com/)**: a recipe app that plans the week, makes the shopping list and finds what you can cook with what's in your fridge.
 - **[Game-stats](https://robert-gamestats.onrender.com/)**: a score keeping app for two card games, with charts and player statistics.
 
 The demos need no sign-up and may take a minute to start.
